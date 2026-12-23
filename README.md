@@ -1,5 +1,16 @@
 # codeSpectra
 
+> [!IMPORTANT]
+> **This library is archived. Use [apeQuake](https://github.com/nmorabowen/apeQuake) instead.**
+> It includes these code spectra and base-shear calculations. The
+> [migration guide](https://nmorabowen.github.io/apeQuake/guides/from-codespectra/)
+> maps the old names to the new ones and lists the results that change.
+
+> [!WARNING]
+> **Known error, not fixed here.** The ASCE 7-16 base shear (`codes.asce7.elf`) does not
+> apply Section 11.4.8, exception 2. For Site Class D with `S1 ≥ 0.2` and `T > Ts`, `Cs`
+> can be up to 33 % too low. In apeQuake, pass `site_class=` to apply it.
+
 Codified seismic design response spectra as first-class Python objects.
 
 Build a spectrum from site parameters, then scale it, reduce it by `R`,
